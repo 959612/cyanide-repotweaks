@@ -10,15 +10,6 @@
       "symbol": "hand.wave",
       "version": "1.0.0",
       "scriptURL": "https://959612.github.io/cyanide-repotweaks/tweaks/hello.js"
-    },
-    {
-      "author": "Yan",
-      "description": "只去掉主屏幕小组件底部的名称，不影响控制中心和 App 图标。无设置，启用就生效。",
-      "id": "com.yan.hidewidgetlabels",
-      "name": "HideWidgetLabels",
-      "symbol": "rectangle.3.group",
-      "version": "1.0.0",
-      "scriptURL": "https://959612.github.io/cyanide-repotweaks/tweaks/hide_widget_labels.js"
     }
   ]
 }

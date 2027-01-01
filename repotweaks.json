@@ -1,0 +1,15 @@
+{
+  "repoName": "Yan's Cyanide Repository",
+  "author": "Yan",
+  "tweaks": [
+    {
+      "author": "Yan",
+      "description": "示例插件：在 Cyanide 日志里打印一句话。",
+      "id": "com.yan.hello",
+      "name": "Hello",
+      "symbol": "hand.wave",
+      "version": "1.0.0",
+      "scriptURL": "https://959612.github.io/cyanide-repotweaks/tweaks/hello.js"
+    }
+  ]
+}
